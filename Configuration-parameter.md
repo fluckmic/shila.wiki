@@ -6,3 +6,6 @@
 
 ### Network Side
 * **Waiting time traffic conn establishment**: Minimal waiting time before a connection establishment with the traffic server endpoint is attempted.
+
+### Working Side
+* **NumberOfWorkerPerChannel**: Number of worker per packet channel.
