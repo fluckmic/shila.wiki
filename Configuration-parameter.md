@@ -1,4 +1,5 @@
 ### Logging 
+* **PrintVerbose**: Print verbose messages.
 
 ### Connections
 * **VacuumInterval**: Minimal amount of time between two vacuum processes.
