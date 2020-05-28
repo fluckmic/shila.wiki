@@ -10,6 +10,7 @@
 * **SizeEngressBuffer**: Size (shila packets) of the egress buffer.
 * **SizeRawIngressBuffer**: Size (bytes) of the raw ingress buffer.
 * **SizeRawIngressStorage**: Size (bytes) of the storage holding raw ingress data.
+* **ReadSizeRawIngres**: Minimal number of bytes read from the raw ingress channel at once.
 
 
 ### Network Side
