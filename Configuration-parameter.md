@@ -5,6 +5,12 @@
 * **VacuumInterval**: Minimal amount of time between two vacuum processes.
 * **MaxTimeUntouched**: Maximal amount of time a connection can stay untouched before it is closed.
 
+### Kernel Side
+* **NumberOfEgressInterfaces**: Number of the egress virtual interfaces.
+* **EgressNamespace**: The name of the egress namespace.
+* **IngressNamespace**: The name of the ingress namespace.
+* **IngressIP**: The IP of the ingress virtual interface.
+
 ### Kernel Endpoint
 * **SizeIngressBuffer**: Size (shila packets) of the ingress buffer.
 * **SizeEngressBuffer**: Size (shila packets) of the egress buffer.
