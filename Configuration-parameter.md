@@ -5,6 +5,13 @@
 * **VacuumInterval**: Minimal amount of time between two vacuum processes.
 * **MaxTimeUntouched**: Maximal amount of time a connection can stay untouched before it is closed.
 
+### Kernel Endpoint
+* **SizeIngressBuffer**: Size (shila packets) of the ingress buffer.
+* **SizeEngressBuffer**: Size (shila packets) of the egress buffer.
+* **SizeRawIngressBuffer**: Size (bytes) of the raw ingress buffer.
+* **SizeRawIngressStorage**: Size (bytes) of the storage holding raw ingress data.
+
+
 ### Network Side
 * **Waiting time traffic conn establishment**: Minimal waiting time before a connection establishment with the traffic server endpoint is attempted.
 
