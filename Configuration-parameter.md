@@ -1,6 +1,9 @@
 ### Logging 
 * **PrintVerbose**: Print verbose messages.
 
+### Netflow
+* **Path**: Path from where to load the routing entries inserted at startup. 
+
 ### Connections
 * **VacuumInterval**: Minimal amount of time between two vacuum processes.
 * **MaxTimeUntouched**: Maximal amount of time a connection can stay untouched before it is closed.
