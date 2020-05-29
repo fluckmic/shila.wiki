@@ -23,6 +23,7 @@
 
 ### Network Side
 * **WaitingTimeTrafficConnEstablishment**: Minimal waiting time before a connection establishment with the traffic server endpoint is attempted.
+* **ContactingServerPort**: Default port on which shila is listening for incoming contacting connections.
 
 ### Working Side
 * **NumberOfWorkerPerChannel**: Number of worker per packet channel.
