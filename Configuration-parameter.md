@@ -19,11 +19,14 @@
 * **SizeEngressBuffer**: Size (shila packets) of the egress buffer.
 * **SizeRawIngressBuffer**: Size (bytes) of the raw ingress buffer.
 * **SizeRawIngressStorage**: Size (bytes) of the storage holding raw ingress data.
-* **ReadSizeRawIngres**: Minimal number of bytes read from the raw ingress channel at once.
+* **ReadSizeRawIngress**: Minimal number of bytes read from the raw ingress channel at once.
 
 ### Network Side
 * **WaitingTimeTrafficConnEstablishment**: Minimal waiting time before a connection establishment with the traffic server endpoint is attempted.
 * **ContactingServerPort**: Default port on which shila is listening for incoming contacting connections.
+
+### Network Endpoint
+
 
 ### Working Side
 * **NumberOfWorkerPerChannel**: Number of worker per packet channel.
