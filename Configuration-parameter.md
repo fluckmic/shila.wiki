@@ -27,7 +27,13 @@
 * **ContactingServerPort**: Default port on which shila is listening for incoming contacting connections.
 
 ### Network Endpoint
-
+* **SizeIngressBuffer**: Size (shila packets) of the ingress buffer.
+* **SizeEgressBuffer**: Size (shila packets) of the egress buffer.
+* **SizeRawIngressBuffer**: Size (bytes) of the raw ingress buffer.
+* **SizeRawIngressStorage**: Size (bytes) of the storage holding raw ingress data.
+* **ReadSizeRawIngress**: Minimal number of bytes read from the raw ingress channel at once.
+* **WaitingTimeUntilConnectionRetry**: Time to wait until a client endpoint tries to reconnect after a established connection has failed.
+* **SizeHoldingArea**: Initial size (shila packets) of the holding area.
 
 ### Working Side
 * **NumberOfWorkerPerChannel**: Number of worker per packet channel.
