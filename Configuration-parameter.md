@@ -20,6 +20,7 @@
 * **SizeRawIngressBuffer**: Size (bytes) of the raw ingress buffer.
 * **SizeRawIngressStorage**: Size (bytes) of the storage holding raw ingress data.
 * **ReadSizeRawIngress**: Minimal number of bytes read from the raw ingress channel at once.
+* **WaitingTimeUntilEscalation**: Time to wait until a kernel endpoint escalates after a connection to a tun device has been lost.
 
 ### Network Side
 * **WaitingTimeTrafficConnEstablishment**: Minimal waiting time before a connection establishment with the traffic server endpoint is attempted.
