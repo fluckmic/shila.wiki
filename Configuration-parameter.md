@@ -21,9 +21,8 @@
 * **SizeRawIngressStorage**: Size (bytes) of the storage holding raw ingress data.
 * **ReadSizeRawIngres**: Minimal number of bytes read from the raw ingress channel at once.
 
-
 ### Network Side
-* **Waiting time traffic conn establishment**: Minimal waiting time before a connection establishment with the traffic server endpoint is attempted.
+* **WaitingTimeTrafficConnEstablishment**: Minimal waiting time before a connection establishment with the traffic server endpoint is attempted.
 
 ### Working Side
 * **NumberOfWorkerPerChannel**: Number of worker per packet channel.
